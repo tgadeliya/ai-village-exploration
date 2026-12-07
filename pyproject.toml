@@ -1,0 +1,24 @@
+[project]
+name = "aiv"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Tsimur Hadeliya", email = "tgadeliya@gmail.com" }
+]
+requires-python = ">=3.13.3"
+dependencies = [
+    "datasets>=5.1.0",
+    "duckdb>=2.0.0",
+    "huggingface-hub>=2.4.0",
+    "ijson",
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.1",
+    "polars>=2.1.0",
+    "pyarrow>=26.0.1",
+    "python-dotenv>=1.2.4",
+]
+
+[build-system]
+requires = ["uv_build>=0.9.18,<0.10.0"]
+build-backend = "uv_build"

@@ -1,3 +1,9 @@
+# custom per project
+data/
+# personal research log
+log/
+
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
